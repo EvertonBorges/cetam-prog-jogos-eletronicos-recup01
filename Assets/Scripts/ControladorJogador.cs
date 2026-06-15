@@ -6,15 +6,15 @@ public class ControladorJogador : MonoBehaviour
     public Animator animator;
     public Rigidbody2D rb;
     public LayerMask layerChao;
+    public SpriteRenderer spriteRenderer;
     public AudioSource audioSource;
     public float speed;
     public float jumpForce;
-
+    private bool olhandoParaDireita = true;
     private bool noChao = false;
-
-    private void Update()
+   private void Update()
     {
-        var horizontal = Input.GetAxis("Vertical");
+        var horizontal = Input.GetAxis("Horizontal");
         var velocity = rb.linearVelocity;
         velocity.x = horizontal * speed;
         
@@ -35,6 +35,18 @@ public class ControladorJogador : MonoBehaviour
             animator.SetTrigger("Pular");
             audioSource.Play();
         }
+
+        if (olhandoParaDireita && horizontal < 0f)
+        {
+            spriteRenderer.flipX = true;
+            olhandoParaDireita = false;
+        }
+        else if (!olhandoParaDireita && horizontal > 0f)
+        {
+            spriteRenderer.flipX = false;
+            olhandoParaDireita = true;
+        }
     }
     
 }
+
