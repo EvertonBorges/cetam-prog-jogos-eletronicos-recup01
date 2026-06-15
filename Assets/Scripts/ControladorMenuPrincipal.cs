@@ -19,5 +19,9 @@ public class ControladorMenuPrincipal : MonoBehaviour
     {
         SceneManager.LoadScene("SCN_Creditos");
     }
-
+    public void BTN_Retornar()
+    {
+        SceneManager.LoadScene("SCN_MenuPrincipal");
+    }
 }
+

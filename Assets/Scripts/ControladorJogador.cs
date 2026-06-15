@@ -1,5 +1,5 @@
 using UnityEngine;
-
+using TMPro;
 public class ControladorJogador : MonoBehaviour
 {
 
@@ -9,15 +9,29 @@ public class ControladorJogador : MonoBehaviour
     public AudioSource audioSource;
     public float speed;
     public float jumpForce;
-
+    public TextMeshProUGUI textoContadorMacas; 
+    public AudioClip somColetaMaca;
+    private int quantidadeMacas = 0;
+    private SpriteRenderer spriteRenderer;
     private bool noChao = false;
 
+  void Start()
+{
+    spriteRenderer = GetComponent<SpriteRenderer>();
+}
     private void Update()
     {
-        var horizontal = Input.GetAxis("Vertical");
+        var horizontal = Input.GetAxis("Horizontal");
         var velocity = rb.linearVelocity;
         velocity.x = horizontal * speed;
-        
+        if (horizontal > 0f)
+{
+    spriteRenderer.flipX = false; // Se ele estiver indo para a direita, vira o sprite
+}
+else if (horizontal < 0f)
+{
+    spriteRenderer.flipX = true; // Se ele estiver indo para la esquerda, volta ao normal
+}
         animator.SetFloat("yVelocidade", velocity.y);
         animator.SetBool("Correndo", horizontal != 0f);
 
@@ -34,7 +48,25 @@ public class ControladorJogador : MonoBehaviour
             rb.AddForce(Vector2.up * jumpForce);
             animator.SetTrigger("Pular");
             audioSource.Play();
+  }
+    }
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Maca"))
+        {
+            quantidadeMacas++;
+
+            if (textoContadorMacas != null)
+            {
+                textoContadorMacas.text = quantidadeMacas.ToString();
+            }
+
+            if (somColetaMaca != null && audioSource != null)
+            {
+                audioSource.PlayOneShot(somColetaMaca);
+            }
+
+            Destroy(collision.gameObject);
         }
     }
-    
 }
