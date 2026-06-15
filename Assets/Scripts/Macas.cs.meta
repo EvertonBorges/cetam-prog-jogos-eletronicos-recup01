@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 01776d01fee563144a8956ca9ca985fd
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - controladorUIMaca: {fileID: 6548424984750620022, guid: 4f52ae9b6aeef6f4ab7e62787efc3672, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
