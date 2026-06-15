@@ -261,7 +261,7 @@ GameObject:
   - component: {fileID: 19334201}
   m_Layer: 0
   m_Name: "Ma\xE7\xE3 (8)"
-  m_TagString: Untagged
+  m_TagString: maca
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -480,7 +480,7 @@ GameObject:
   - component: {fileID: 87242778}
   m_Layer: 0
   m_Name: "Ma\xE7\xE3 (6)"
-  m_TagString: Untagged
+  m_TagString: maca
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -604,6 +604,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 166156762}
+  - component: {fileID: 166156763}
   m_Layer: 0
   m_Name: Plataforma
   m_TagString: Untagged
@@ -629,6 +630,52 @@ Transform:
   - {fileID: 1763450350}
   m_Father: {fileID: 2140092125}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!61 &166156763
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 166156761}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.006191373, y: 0.9100889}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 3.0354044, y: 0.29421687}
+  m_EdgeRadius: 0
 --- !u!1 &206394205
 GameObject:
   m_ObjectHideFlags: 0
@@ -744,7 +791,7 @@ GameObject:
   - component: {fileID: 290055371}
   m_Layer: 0
   m_Name: "Ma\xE7\xE3 (7)"
-  m_TagString: Untagged
+  m_TagString: maca
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -872,7 +919,7 @@ GameObject:
   - component: {fileID: 406314669}
   m_Layer: 0
   m_Name: "Ma\xE7\xE3 (14)"
-  m_TagString: Untagged
+  m_TagString: maca
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1000,7 +1047,7 @@ GameObject:
   - component: {fileID: 426613307}
   m_Layer: 0
   m_Name: "Ma\xE7\xE3 (12)"
-  m_TagString: Untagged
+  m_TagString: maca
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1128,7 +1175,7 @@ GameObject:
   - component: {fileID: 516704831}
   m_Layer: 0
   m_Name: "Ma\xE7\xE3 (5)"
-  m_TagString: Untagged
+  m_TagString: maca
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1407,7 +1454,7 @@ GameObject:
   - component: {fileID: 565016164}
   m_Layer: 0
   m_Name: "Ma\xE7\xE3 (4)"
-  m_TagString: Untagged
+  m_TagString: maca
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1664,7 +1711,7 @@ GameObject:
   - component: {fileID: 678908684}
   m_Layer: 0
   m_Name: "Ma\xE7\xE3 (2)"
-  m_TagString: Untagged
+  m_TagString: maca
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -15853,7 +15900,7 @@ GameObject:
   - component: {fileID: 1008115168}
   m_Layer: 0
   m_Name: "Ma\xE7\xE3"
-  m_TagString: Untagged
+  m_TagString: maca
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -15981,7 +16028,7 @@ GameObject:
   - component: {fileID: 1152491849}
   m_Layer: 0
   m_Name: "Ma\xE7\xE3"
-  m_TagString: Untagged
+  m_TagString: maca
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -16109,7 +16156,7 @@ GameObject:
   - component: {fileID: 1169570374}
   m_Layer: 0
   m_Name: "Ma\xE7\xE3 (3)"
-  m_TagString: Untagged
+  m_TagString: maca
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -16328,7 +16375,7 @@ GameObject:
   - component: {fileID: 1269029950}
   m_Layer: 0
   m_Name: "Ma\xE7\xE3"
-  m_TagString: Untagged
+  m_TagString: maca
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -16505,7 +16552,7 @@ GameObject:
   - component: {fileID: 1419143581}
   m_Layer: 0
   m_Name: "Ma\xE7\xE3 (1)"
-  m_TagString: Untagged
+  m_TagString: maca
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -16633,7 +16680,7 @@ GameObject:
   - component: {fileID: 1435021014}
   m_Layer: 0
   m_Name: "Ma\xE7\xE3 (11)"
-  m_TagString: Untagged
+  m_TagString: maca
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -16989,7 +17036,7 @@ GameObject:
   - component: {fileID: 1894327746}
   m_Layer: 0
   m_Name: "Ma\xE7\xE3"
-  m_TagString: Untagged
+  m_TagString: maca
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -17117,7 +17164,7 @@ GameObject:
   - component: {fileID: 1944907850}
   m_Layer: 0
   m_Name: "Ma\xE7\xE3 (10)"
-  m_TagString: Untagged
+  m_TagString: maca
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -17245,7 +17292,7 @@ GameObject:
   - component: {fileID: 1961817283}
   m_Layer: 0
   m_Name: "Ma\xE7\xE3 (9)"
-  m_TagString: Untagged
+  m_TagString: maca
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -17373,7 +17420,7 @@ GameObject:
   - component: {fileID: 1967019901}
   m_Layer: 0
   m_Name: "Ma\xE7\xE3 (13)"
-  m_TagString: Untagged
+  m_TagString: maca
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -17645,7 +17692,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 3
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -17675,8 +17722,10 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 1
   audioSource: {fileID: 17750510}
+  somMaca: {fileID: 8300000, guid: bf079215624bbc94abba0ae713d10cb0, type: 3}
   speed: 12
-  jumpForce: 200
+  jumpForce: 1000
+  textoContador: {fileID: 1737624452}
 --- !u!95 &2098437132
 Animator:
   serializedVersion: 7
@@ -17805,8 +17854,8 @@ Transform:
   m_Children:
   - {fileID: 820098651}
   - {fileID: 569249006}
-  - {fileID: 166156762}
   - {fileID: 1398597121}
+  - {fileID: 166156762}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1660057539 &9223372036854775807

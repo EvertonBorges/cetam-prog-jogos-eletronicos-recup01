@@ -17,10 +17,10 @@ AnimatorStateMachine:
     m_Position: {x: 650, y: 110, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 7412842535391277186}
-    m_Position: {x: 650, y: 230, z: 0}
+    m_Position: {x: 710, y: 270, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 3623908816258392787}
-    m_Position: {x: 330, y: 230, z: 0}
+    m_Position: {x: 280, y: 270, z: 0}
   - serializedVersion: 1
     m_State: {fileID: -906180956824645418}
     m_Position: {x: 490, y: 330, z: 0}
@@ -139,6 +139,12 @@ AnimatorController:
     m_Controller: {fileID: 9100000}
   - m_Name: NoChao
     m_Type: 4
+    m_DefaultFloat: 0
+    m_DefaultInt: 0
+    m_DefaultBool: 0
+    m_Controller: {fileID: 9100000}
+  - m_Name: xVelocidade
+    m_Type: 1
     m_DefaultFloat: 0
     m_DefaultInt: 0
     m_DefaultBool: 0
